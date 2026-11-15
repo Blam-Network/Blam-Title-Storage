@@ -8983,7 +8983,7 @@
                 }
               }
             },
-            "m_loadout_palette_index": 2
+            "m_loadout_palette_index": 1
           }
         },
         {
@@ -8998,7 +8998,7 @@
                 }
               }
             },
-            "m_loadout_palette_index": 1
+            "m_loadout_palette_index": 0
           }
         },
         {
@@ -15159,7 +15159,7 @@
       ],
       "m_object_filters": [
         {
-          "m_label_string_index": 0,
+          "m_label_string_index": -1,
           "m_valid_parameters": {
             "object_type": true,
             "team": false,
@@ -15171,7 +15171,7 @@
           "m_min": 0
         },
         {
-          "m_label_string_index": 0,
+          "m_label_string_index": -1,
           "m_valid_parameters": {
             "object_type": true,
             "team": false,
@@ -15183,7 +15183,7 @@
           "m_min": 0
         },
         {
-          "m_label_string_index": 2,
+          "m_label_string_index": 1,
           "m_valid_parameters": {
             "object_type": false,
             "team": false,
@@ -15192,7 +15192,7 @@
           "m_min": 0
         },
         {
-          "m_label_string_index": 3,
+          "m_label_string_index": 2,
           "m_valid_parameters": {
             "object_type": false,
             "team": false,
@@ -15201,7 +15201,7 @@
           "m_min": 1
         },
         {
-          "m_label_string_index": 4,
+          "m_label_string_index": 3,
           "m_valid_parameters": {
             "object_type": false,
             "team": false,
@@ -15210,7 +15210,7 @@
           "m_min": 0
         },
         {
-          "m_label_string_index": 0,
+          "m_label_string_index": -1,
           "m_valid_parameters": {
             "object_type": true,
             "team": false,

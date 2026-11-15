@@ -38,10 +38,6 @@ jobs:
         ./tools/blf_cli title-storage build "./Halo Reach/Beta" "./title/4d53885c/tracked/09664" "Halo: Reach" 09730.10.04.09.1309.omaha_delta
         ./tools/blf_cli title-storage build "./Halo Reach/Beta" "./title/4d53885c/tracked/09449" "Halo: Reach" 09449.10.03.25.1545.omaha_beta
         ./tools/blf_cli title-storage build "./Halo Reach/Alpha" "./title/4d53885c/tracked/08516" "Halo: Reach" 08516.10.02.19.1607.omaha_alpha
-    - name: Build [Ares]
-      run: './tools/blf_cli title-storage build "./Ares/Untracked" "./title/ares/untracked/username/main" "Ares" untracked'
-    - name: Build [Halo Online]
-      run: './tools/blf_cli title-storage build "./Halo Online" "./title/4d530877/donkey/tracked/106708" "Halo: Online" 1.106708_cert_ms23___release'
     - uses: actions/upload-artifact@v4
       with:
         name: "Title Storage"

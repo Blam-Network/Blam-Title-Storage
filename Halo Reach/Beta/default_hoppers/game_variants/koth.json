@@ -6784,6 +6784,15 @@
       ],
       "m_object_filters": [
         {
+          "m_label_string_index": 1,
+          "m_valid_parameters": {
+            "object_type": false,
+            "team": false,
+            "user_data": false
+          },
+          "m_min": 0
+        },
+        {
           "m_label_string_index": 2,
           "m_valid_parameters": {
             "object_type": false,
@@ -6811,16 +6820,7 @@
           "m_min": 0
         },
         {
-          "m_label_string_index": 5,
-          "m_valid_parameters": {
-            "object_type": false,
-            "team": false,
-            "user_data": false
-          },
-          "m_min": 0
-        },
-        {
-          "m_label_string_index": 0,
+          "m_label_string_index": -1,
           "m_valid_parameters": {
             "object_type": true,
             "team": false,
