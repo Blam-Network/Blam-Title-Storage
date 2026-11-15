@@ -1557,11 +1557,11 @@
               "m_type": "constant",
               "m_immediate_value": 20
             },
-            "m_variable_2": {
+            "m_variable_3": {
               "m_type": "constant",
               "m_immediate_value": 25
             },
-            "m_variable_3": {
+            "m_variable_4": {
               "m_type": "constant",
               "m_immediate_value": 10
             }
@@ -5793,6 +5793,15 @@
       ],
       "m_object_filters": [
         {
+          "m_label_string_index": 1,
+          "m_valid_parameters": {
+            "object_type": false,
+            "team": false,
+            "user_data": false
+          },
+          "m_min": 0
+        },
+        {
           "m_label_string_index": 2,
           "m_valid_parameters": {
             "object_type": false,
@@ -5830,15 +5839,6 @@
         },
         {
           "m_label_string_index": 6,
-          "m_valid_parameters": {
-            "object_type": false,
-            "team": false,
-            "user_data": false
-          },
-          "m_min": 0
-        },
-        {
-          "m_label_string_index": 7,
           "m_valid_parameters": {
             "object_type": false,
             "team": false,

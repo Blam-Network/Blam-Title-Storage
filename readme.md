@@ -18,6 +18,35 @@ blf_cli
   12070.08.09.05.2031.halo3_ship
 ```
 
+## Halo 3 [Epsilon]
+Title Storage configuration for builds shortly before release and `11856.07.08.20.2332.release` which was built 15 minutes after release.
+- 11856.07.08.20.2332.release (Epsilon)
+- 11729.07.08.10.0021.main (Expo)
+- 11637.07.08.02.2348.release (Epsilon Refresh)
+
+These versions of Halo 3 come with few maps which is why they are configured separately to Release. Maps included are:
+- Sandtrap
+- Valhalla
+- Last Resort
+- Snowbound
+- High Ground
+
+## Halo 3 [Beta]
+Configuration for builds from the public Beta test phase.
+- 10015.07.05.14.2217.delta (TU 1)
+- 09699.07.05.01.1534.delta
+> **NOTE**: More unreleased versions exist from around this time.
+
+## Halo 3 [Delta]
+Configuration for various leaked in-development builds between the Alpha and Beta stages. Includes:
+- 08172.07.03.08.2240.delta
+- 08117.07.03.07.1702.delta
+
+## Halo 3 [Alpha]
+Configuration for Alpha or "Pimps At Sea" versions of Halo 3, including:
+- 06481.06.11.17.1330.alpha_release
+> **NOTE**: A partial dump of an older build exists, though it does not include any maps other than the mainmenu and does not appear to use BLF files.
+
 ## Halo 3 ODST
 Configuration for Halo 3 ODST `13895.09.04.27.2201.atlas_release`. ODST doesn't have many online-features, but notably includes a special MOTD popup which displays when Vidmaster achievements have been unlocked.
 
@@ -46,42 +75,6 @@ Configuration for the Public and Private Beta builds of Halo: Reach. All include
 
 ## Halo: Reach [Alpha]
 Configuration for Halo: Reach's Private Alpha `08516.10.02.19.1607.omaha_alpha`. Includes the same maps as the Beta, uses older map & game variant versions.
-
-## Halo Online
-Title storage for Halo Online ms23. For use with [ManagedDonkey](https://github.com/twist84/ManagedDonkey).
-
-## Ares
-Title storage for Halo 3 mod testing. Basically the same as Halo 3 Release.
-
-## Unsupported Versions
-### Halo 3 Epsilon
-Title Storage configuration for builds shortly before release and `11856.07.08.20.2332.release` which was built 15 minutes after release.
-- 11856.07.08.20.2332.release (Epsilon)
-- 11729.07.08.10.0021.main (Expo)
-- 11637.07.08.02.2348.release (Epsilon Refresh)
-
-These versions of Halo 3 come with few maps which is why they are configured separately to Release. Maps included are:
-- Sandtrap
-- Valhalla
-- Last Resort
-- Snowbound
-- High Ground
-
-### Halo 3 Beta
-Configuration for builds from the public Beta test phase.
-- 10015.07.05.14.2217.delta (TU 1)
-- 09699.07.05.01.1534.delta
-> **NOTE**: More unreleased versions exist from around this time.
-
-### Halo 3 Delta
-Configuration for various leaked in-developmnent builds between the Alpha and Beta stages. Includes:
-- 08172.07.03.08.2240.delta
-- 08117.07.03.07.1702.delta
-
-### Halo 3 Alpha
-Configuration for Alpha or "Pimps At Sea" versions of Halo 3, including:
-- 06481.06.11.17.1330.alpha_release
-> **NOTE**: A partial dump of an older build exists, though it does not include any maps other than the mainmenu and does not appear to use BLF files.
 
 ## Halo: Reach
 ### Demo

@@ -24141,6 +24141,15 @@
       ],
       "m_object_filters": [
         {
+          "m_label_string_index": 7,
+          "m_valid_parameters": {
+            "object_type": false,
+            "team": false,
+            "user_data": false
+          },
+          "m_min": 0
+        },
+        {
           "m_label_string_index": 8,
           "m_valid_parameters": {
             "object_type": false,
@@ -24222,16 +24231,7 @@
           "m_min": 0
         },
         {
-          "m_label_string_index": 17,
-          "m_valid_parameters": {
-            "object_type": false,
-            "team": false,
-            "user_data": false
-          },
-          "m_min": 0
-        },
-        {
-          "m_label_string_index": 0,
+          "m_label_string_index": -1,
           "m_valid_parameters": {
             "object_type": true,
             "team": false,
@@ -24239,6 +24239,15 @@
           },
           "m_object_type": {
             "m_object_type_index": 139
+          },
+          "m_min": 0
+        },
+        {
+          "m_label_string_index": 17,
+          "m_valid_parameters": {
+            "object_type": false,
+            "team": false,
+            "user_data": false
           },
           "m_min": 0
         },
@@ -24252,16 +24261,7 @@
           "m_min": 0
         },
         {
-          "m_label_string_index": 19,
-          "m_valid_parameters": {
-            "object_type": false,
-            "team": false,
-            "user_data": false
-          },
-          "m_min": 0
-        },
-        {
-          "m_label_string_index": 0,
+          "m_label_string_index": -1,
           "m_valid_parameters": {
             "object_type": true,
             "team": false,
@@ -24273,7 +24273,7 @@
           "m_min": 0
         },
         {
-          "m_label_string_index": 20,
+          "m_label_string_index": 19,
           "m_valid_parameters": {
             "object_type": false,
             "team": false,
@@ -24282,7 +24282,7 @@
           "m_min": 0
         },
         {
-          "m_label_string_index": 0,
+          "m_label_string_index": -1,
           "m_valid_parameters": {
             "object_type": true,
             "team": false,

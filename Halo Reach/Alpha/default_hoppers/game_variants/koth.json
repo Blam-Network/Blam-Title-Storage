@@ -6574,6 +6574,15 @@
       ],
       "m_object_filters": [
         {
+          "m_label_string_index": 56,
+          "m_valid_parameters": {
+            "object_type": false,
+            "team": false,
+            "user_data": false
+          },
+          "m_min": 0
+        },
+        {
           "m_label_string_index": 57,
           "m_valid_parameters": {
             "object_type": false,
@@ -6593,15 +6602,6 @@
         },
         {
           "m_label_string_index": 59,
-          "m_valid_parameters": {
-            "object_type": false,
-            "team": false,
-            "user_data": false
-          },
-          "m_min": 0
-        },
-        {
-          "m_label_string_index": 60,
           "m_valid_parameters": {
             "object_type": false,
             "team": false,
