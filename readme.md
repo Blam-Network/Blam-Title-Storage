@@ -1,5 +1,5 @@
 # Blam Title Storage
-This repository contains configuration file for online functionality of Xbox 360 generation Halo games.
+This repository contains configuration file for online functionality of Xbox and Xbox 360 generation Halo games.
 Features available vary by title and version, but tend to include Matchmaking Playlists, MOTD messages, etc.
 ## Halo 3 [Release]
 Configuration for the public Release versions of Halo 3. While they all use the same configuration, we currently only target Title-Update 2 `12070.08.09.05.2031.halo3_ship`. If support for TU1 or TU0 is ever required, this is simply a case of including that version's network configuration file.

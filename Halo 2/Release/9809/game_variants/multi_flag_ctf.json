@@ -1,0 +1,72 @@
+{
+  "flags": {
+    "built_in": false
+  },
+  "description_index": -1,
+  "name": "Multi Flag CTF",
+  "game_engine_index": "ctf",
+  "game_engine_flags": {
+    "teams_enabled": true,
+    "motion_sensor": true,
+    "invisibility": false,
+    "rounds_reset_map": true,
+    "tie_resolution": false,
+    "observers": false,
+    "team_changing": false,
+    "friendly_fire": true,
+    "overshields_on_map": true,
+    "active_camo_on_map": true,
+    "grenades_on_map": true,
+    "starting_grenades": true,
+    "players_extra_damage": false,
+    "players_damage_resistant": false,
+    "force_even_teams": false
+  },
+  "round_setting": "one_round",
+  "score_to_win_round": 3,
+  "round_time_limit": 720,
+  "join_in_progress": 0,
+  "maximum_players": 16,
+  "maximum_living_players": 16,
+  "lives_per_round": 0,
+  "respawn_time": 10,
+  "suicide_penalty": 10,
+  "shield_setting": "normal_shields",
+  "team_score_setting": "sum",
+  "team_respawn_setting": "none",
+  "betrayal_penalty": 10,
+  "maximum_allowable_teams": 0,
+  "vehicle_respawn_setting": "map_default",
+  "primary_light_land_vehicle": "map_default",
+  "secondary_light_land_vehicle": "map_default",
+  "primary_heavy_land_vehicle": "map_default",
+  "primary_flying_vehicle": "map_default",
+  "secondary_heavy_land_vehicle": "map_default",
+  "primary_turret_vehicle": "map_default",
+  "secondary_turret_vehicle": "map_default",
+  "weapon_set": "map_default",
+  "weapon_respawn_setting": "map_default",
+  "starting_equipment_primary": "map_default",
+  "starting_equipment_secondary": "map_default",
+  "game_engine_variant": {
+    "ctf": {
+      "flags": {
+        "unused": false,
+        "sudden_death": true,
+        "flag_may_be_returned": false,
+        "flag_at_home_to_score": false,
+        "driving_gunning_with_flag": false,
+        "sticky_arming": false,
+        "carrier_damage_resistant": false,
+        "carrier_invisible": false
+      },
+      "flag_reset_time": 30,
+      "speed_with_flag": "slow",
+      "flag_hit_damage": "massive",
+      "waypoint_to_own_flag": "when_dropped",
+      "game_type": "all_flags",
+      "bomb_arming_time": 0,
+      "bomb_fuse_time": 0
+    }
+  }
+}

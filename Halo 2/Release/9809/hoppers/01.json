@@ -1,0 +1,303 @@
+{
+  "configuration": {
+    "m_hopper_type": "ranked_teams",
+    "m_status": "none",
+    "m_leaderboard_identifier": 2,
+    "m_name": {
+      "en": "Team Skirmish"
+    },
+    "m_description": {
+      "en": "Ranked 4 on 4. Objective games and Team Slayer on small and medium maps."
+    },
+    "m_maximum_match_skill_levels": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127
+    ],
+    "m_give_up_timeout_msec": 150000,
+    "m_maximum_game_start_timeout_msec": 30000,
+    "m_game_start_timeouts": [
+      2147483647,
+      2147483647,
+      2147483647,
+      2147483647,
+      2147483647,
+      30000,
+      30000,
+      0,
+      2147483647,
+      2147483647,
+      2147483647,
+      2147483647,
+      2147483647,
+      2147483647,
+      2147483647,
+      2147483647
+    ],
+    "m_bungienet_user_restriction_level": "unknown",
+    "m_hopper_visible_for_non_bungienet_users": false,
+    "m_configuration": {
+      "ranked_teams": {
+        "team_count": 2,
+        "minimum_team_size": 3,
+        "maximum_team_size": 4,
+        "maximum_team_imbalance": 0,
+        "minimum_squad_size": 1,
+        "maximum_squad_size": 4,
+        "enable_big_squad_restrictions": true,
+        "minimum_big_squad_size": 3,
+        "maximum_big_squad_size": 4,
+        "maximum_big_squad_imbalance": 0
+      }
+    }
+  },
+  "playlist": {
+    "entries": [
+      {
+        "map_id": 30,
+        "preference": 10,
+        "game_variant": "1_flag_ctf"
+      },
+      {
+        "map_id": 70,
+        "preference": 6,
+        "game_variant": "classic_ctf"
+      },
+      {
+        "map_id": 60,
+        "preference": 5,
+        "game_variant": "rapid_assault"
+      },
+      {
+        "map_id": 80,
+        "preference": 5,
+        "game_variant": "team_crazy_king"
+      },
+      {
+        "map_id": 110,
+        "preference": 4,
+        "game_variant": "minor_assault"
+      },
+      {
+        "map_id": 50,
+        "preference": 3,
+        "game_variant": "teamball"
+      },
+      {
+        "map_id": 70,
+        "preference": 3,
+        "game_variant": "teamball"
+      },
+      {
+        "map_id": 30,
+        "preference": 3,
+        "game_variant": "assault"
+      },
+      {
+        "map_id": 20,
+        "preference": 3,
+        "game_variant": "minor_assault"
+      },
+      {
+        "map_id": 20,
+        "preference": 3,
+        "game_variant": "three_plots"
+      },
+      {
+        "map_id": 50,
+        "preference": 3,
+        "game_variant": "three_plots"
+      },
+      {
+        "map_id": 10,
+        "preference": 2,
+        "game_variant": "team_slayer"
+      },
+      {
+        "map_id": 50,
+        "preference": 2,
+        "game_variant": "team_slayer"
+      },
+      {
+        "map_id": 10,
+        "preference": 2,
+        "game_variant": "1_flag_ctf_fast"
+      },
+      {
+        "map_id": 60,
+        "preference": 2,
+        "game_variant": "1_flag_ctf_fast"
+      },
+      {
+        "map_id": 100,
+        "preference": 2,
+        "game_variant": "classic_ctf"
+      },
+      {
+        "map_id": 70,
+        "preference": 2,
+        "game_variant": "team_slayer"
+      },
+      {
+        "map_id": 20,
+        "preference": 1,
+        "game_variant": "classic_ctf"
+      },
+      {
+        "map_id": 20,
+        "preference": 1,
+        "game_variant": "shotgun_ctf"
+      },
+      {
+        "map_id": 50,
+        "preference": 1,
+        "game_variant": "1_flag_ctf_fast"
+      },
+      {
+        "map_id": 10,
+        "preference": 1,
+        "game_variant": "rapid_assault"
+      },
+      {
+        "map_id": 70,
+        "preference": 1,
+        "game_variant": "three_plots"
+      },
+      {
+        "map_id": 80,
+        "preference": 1,
+        "game_variant": "three_plots"
+      },
+      {
+        "map_id": 80,
+        "preference": 1,
+        "game_variant": "1_flag_ctf_fast"
+      }
+    ]
+  }
+}
