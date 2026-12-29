@@ -163,8 +163,8 @@
     "good_host_downstream_bandwidth_bps": "0x00040000",
     "minimum_voice_repeater_upstream_bandwidth_bps": "0x00020000",
     "minimum_voice_repeater_downstream_bandwidth_bps": "0x00020000",
-    "unknown1": 25600,
-    "unknown3": [
+    "out_of_game_voice_minimum_bandwidth_bps": 25600,
+    "out_of_game_voice_channel_bandwidth_bps": [
       0,
       0,
       37888,
@@ -183,8 +183,8 @@
       197632,
       209920
     ],
-    "unknown2": 35840,
-    "unknown4": [
+    "in_game_voice_minimum_bandwidth_bps": 35840,
+    "in_game_voice_channel_bandwidth_bps": [
       0,
       0,
       48128,
@@ -355,8 +355,8 @@
     },
     "world": {
       "maximum_catchup_views": 8,
-      "unknown1": 30000,
-      "unknown2": 45000,
+      "join_timeout": 30000,
+      "establishing_view_timeout": 45000,
       "pause_game_required_machines_fraction": 0.25,
       "maximum_catchup_attempts": 3,
       "catchup_failure_timeout": 2000,
